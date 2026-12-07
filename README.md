@@ -4,7 +4,8 @@
 
 <h3>🎓 Welcome to Result / Grade Calculator 🚀</h3>
 
-[![Live Demo](https://img.shields.io/badge/LIVE%20DEMO-CLICK%20HERE-e11d48?style=for-the-badge&logo=googlechrome&logoColor=white)](https://USERNAME.github.io/REPO-NAME/)
+[![Live Demo](https://img.shields.io/badge/LIVE%20DEMO-CLICK%20HERE-e11d48?style=for-the-badge&logo=googlechrome&logoColor=white)]([https://USERNAME.github.io/REPO-NAME/](https://unarkhattab456.github.io/result-Grade-Calculator/
+))
 [![Source Code](https://img.shields.io/badge/SOURCE%20CODE-GITHUB-6d28d9?style=for-the-badge&logo=github)](https://github.com/USERNAME/REPO-NAME)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -23,7 +24,8 @@
 
 <div align="center">
 
-### 👉 [Click here to view the Live Website](https://USERNAME.github.io/REPO-NAME/) 👈
+### 👉 [Click here to view the Live Website]([https://USERNAME.github.io/REPO-NAME/](https://unarkhattab456.github.io/result-Grade-Calculator/
+)) 👈
 
 </div>
 
