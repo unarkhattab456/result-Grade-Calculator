@@ -24,7 +24,7 @@
 
 <div align="center">
 
-### 👉 [Click here to view the Live Website]([https://USERNAME.github.io/REPO-NAME/](https://unarkhattab456.github.io/result-Grade-Calculator/
+### 👉 [Click here to view the Live Website](https://unarkhattab456.github.io/result-Grade-Calculator/
 )) 👈
 
 </div>
